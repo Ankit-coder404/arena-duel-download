@@ -41,4 +41,4 @@ Hold **Fire** to open the sights and shoot; the bolt rifle shoots when you let g
 
 Only download the game from this page. The app asks for no camera, microphone, contacts, location or files. To check a download, compare its SHA-256 with the one on the [release page](https://github.com/Ankit-coder404/arena-duel-download/releases/latest).
 
-The two soldiers come from Microsoft Rocketbox, under the [MIT licence](ROCKETBOX-LICENSE.txt). See [where the art comes from](CREDITS.md). Made with Unreal Engine. Unreal is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+The two soldiers come from Microsoft Rocketbox, under the [MIT licence](art/ROCKETBOX-LICENSE.txt). See [where the art comes from](CREDITS.md). Made with Unreal Engine. Unreal is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
