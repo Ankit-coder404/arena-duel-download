@@ -8,8 +8,8 @@ Fight Rook, the computer opponent, or a friend anywhere on the internet. First t
 
 ## Download
 
-- **[Android app](https://github.com/Ankit-coder404/arena-duel-download/releases/latest/download/ArenaDuel-Android.apk)** (about 260 MB): a 64-bit phone with Android 8 or newer
-- **[Windows version](https://github.com/Ankit-coder404/arena-duel-download/releases/latest/download/ArenaDuel-Windows.zip)** (about 460 MB): 64-bit Windows 10 or 11 with a DirectX 12 graphics card
+- **[Android app](https://github.com/coffee-n-commits/arena-duel-download/releases/latest/download/ArenaDuel-Android.apk)** (about 260 MB): a 64-bit phone with Android 8 or newer
+- **[Windows version](https://github.com/coffee-n-commits/arena-duel-download/releases/latest/download/ArenaDuel-Windows.zip)** (about 460 MB): 64-bit Windows 10 or 11 with a DirectX 12 graphics card
 - **[iPhone and iPad](https://arena-duel-j8pt.onrender.com)**: a simpler version that you add to the Home Screen from Safari, see below
 - **[Play in the browser](https://arena-duel-j8pt.onrender.com)**: the same simpler version on any device. The first visit can take a minute.
 
@@ -48,6 +48,6 @@ Hold **Fire** to open the sights and shoot; the bolt rifle shoots when you let g
 
 ## Good to know
 
-Only download the game from this page. The app asks for no camera, microphone, contacts, location or files. To check a download, compare its SHA-256 with the one on the [release page](https://github.com/Ankit-coder404/arena-duel-download/releases/latest).
+Only download the game from this page. The app asks for no camera, microphone, contacts, location or files. To check a download, compare its SHA-256 with the one on the [release page](https://github.com/coffee-n-commits/arena-duel-download/releases/latest).
 
 The two soldiers come from Microsoft Rocketbox, under the [MIT licence](art/ROCKETBOX-LICENSE.txt). See [where the art comes from](CREDITS.md). Made with Unreal Engine. Unreal is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
